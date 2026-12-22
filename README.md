@@ -18,7 +18,7 @@
 
 本仓库只公开安装包和必要的版权、许可与来源声明，不包含应用源码。
 
-- [LICENSE](./LICENSE)：原文保留项目现有基线的 MIT 许可和原版权所有人信息。
+- [LICENSE](./LICENSE)：LoliCode 自有原创代码采用 MIT + NO CLAUDE（MITNC-1.0），文件末尾保留上游基线的 MIT 许可和版权声明。
 - [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)：原文保留相关组件来源、复用范围及许可说明。
 
 上述文件的同步不是为全部 LoliCode 产品重新授予 MIT 许可。
